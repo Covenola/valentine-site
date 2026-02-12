@@ -1,0 +1,65 @@
+body{
+margin:0;
+font-family:Arial;
+background:#ff4d6d;
+color:white;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+overflow:hidden;
+}
+
+.container{
+text-align:center;
+background:rgba(0,0,0,0.2);
+padding:40px;
+border-radius:20px;
+}
+
+button{
+padding:15px 25px;
+margin:10px;
+font-size:18px;
+border:none;
+border-radius:30px;
+cursor:pointer;
+}
+
+.yes{
+background:#ff1744;
+color:white;
+}
+
+.no{
+background:white;
+color:#ff1744;
+}
+
+.gallery{
+display:flex;
+gap:10px;
+justify-content:center;
+flex-wrap:wrap;
+}
+
+.gallery img{
+width:150px;
+height:150px;
+object-fit:cover;
+border-radius:15px;
+}
+
+/* hearts animation */
+.hearts::before{
+content:"❤️ ❤️ ❤️ ❤️ ❤️ ❤️ ❤️ ❤️";
+position:absolute;
+top:-50px;
+font-size:24px;
+animation:fall 10s linear infinite;
+}
+
+@keyframes fall{
+0%{transform:translateY(-100px);}
+100%{transform:translateY(100vh);}
+}

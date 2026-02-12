@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Be My Valentine ❤️</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<audio autoplay loop>
+<source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<div class="hearts"></div>
+
+<div class="container">
+<h1>Zee Baby ❤️</h1>
+<p>You make my world brighter every day.</p>
+<h2>Will you be my Valentine?</h2>
+
+<div class="buttons">
+<a href="yes.html"><button class="yes">YES 😍</button></a>
+<button class="no" id="noBtn">NO 🙃</button>
+</div>
+</div>
+
+<script>
+const noBtn = document.getElementById("noBtn");
+
+noBtn.addEventListener("mouseover", () => {
+const x = Math.random() * window.innerWidth;
+const y = Math.random() * window.innerHeight;
+noBtn.style.position = "absolute";
+noBtn.style.left = x + "px";
+noBtn.style.top = y + "px";
+});
+</script>
+
+</body>
+</html>
